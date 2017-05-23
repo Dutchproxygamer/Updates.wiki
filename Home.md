@@ -1,3 +1,3 @@
-Wiki <-----Version 1.0 (23-5-2017)
+Wiki <-----Version 1.0
 
 In process!
